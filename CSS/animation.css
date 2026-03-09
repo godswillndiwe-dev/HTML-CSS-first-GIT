@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+button{
+    background-color: rgb(86, 15, 250);
+}
+.anime-box{
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    border-radius:50px;
+    margin-top: 20%;
+ color: white;
+ animation-name: rotate;
+ animation-duration: 3s;
+ animation-timing-function: ease-in-out;
+ animation-iteration-count: 10;
+ animation-delay: 3ms;
+
+}
+/* @keyframes bounce {
+0%{
+    transform: translateY(0);
+}
+
+50%{
+    transform: translateY(-50px);
+}
+100%{
+    transform: translateY(0);
+} */
+    
+
+@keyframes rotate {
+0%{
+    transform: rotate(0deg);
+}
+50%{
+    transform: rotate(180deg);
+}
+100%{
+    transform: rotate(360deg);
+}
+}
+.anime-box1{
+   width: 200px;
+    height: 200px;
+    background-color: white;
+    border-radius:50px;
+    margin-top: 20%;
+ color: white;
+ animation-name: roll;
+ animation-duration: 3s;
+ animation-timing-function: ease-in-out;
+ animation-iteration-count: 10;
+ animation-delay: 3ms; 
+ position: relative;
+ bottom: 400px;
+
+}
+.anime-box1{
+   width: 200px;
+    height: 200px;
+    background-color: white;
+    border-radius:50px;
+    margin-top: 20%;
+ color: white;
+ animation-name: roll;
+ animation-duration: 3s;
+ animation-timing-function: ease-in-out;
+ animation-iteration-count: 10;
+ animation-delay: 3ms; 
+ position: relative;
+ bottom: 350px;left: 40px;
+
+}
+    
+@keyframes roll1 {
+0%{
+    transform: rotate(0deg) translateX(0);
+}
+50%{
+    transform: rotate(180deg) translateX(100px);
+}
+100%{
+    transform: rotate(360deg) translateX(0);
+}
+}
+@keyframes roll {
+0%{
+    transform: rotate(0deg) translateX(0);
+}
+50%{
+    transform: rotate(-180deg) translateX(100px);
+}
+100%{
+    transform: rotate(-360deg) translateX(0);
+}
+}

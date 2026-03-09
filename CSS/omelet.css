@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  background-color: #dfc89b;
+}
+.container{
+background-color: #ffffff;
+ position: relative;
+ left: 32%;
+    padding: 30px;
+    height: 1200px;
+    width: 480px;
+    margin-top: 30px;
+    border-radius: 10px;
+       margin-bottom: 30px; 
+       /* box-shadow: 0 8px 30px; */
+}
+.container:hover{
+background-color: #ffffff;
+ position: relative;
+ left: 29%;
+    padding: 30px;
+    height: 1200px;
+    width: 490px;
+    margin-top: 30px;
+    border-radius: 10px;
+       margin-bottom: 30px; 
+       box-shadow: 0 8px 30px;
+}
+
+img{
+    width: 450px;
+    border-radius: 20px;
+    height: 200px;
+    position: relative;
+    right: 13px;
+    bottom: 17px;
+}
+.sec1 h2{
+color: black;
+font-size: 2em;
+margin-bottom: 10px;
+}
+.sec1 p{
+    font-size: 0.8em;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+   margin-top: 7px;
+   margin-bottom: 10px;
+}
+.list1{
+    background-color: rgba(253, 198, 233, 0.829);
+    width:430px;
+    height: 120px;
+    list-style:none ;
+    border-radius: 10px;
+    margin-bottom: 10px;
+   margin-top: 15px;   
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+}
+.list1 li{
+    position: relative;
+    left: 30px;
+    top: 12px;
+    font-size: small;
+        list-style: circle;
+        margin-bottom: 10px;
+}
+.ee p {
+    color: rgb(99, 53, 0);
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    font-size: 1.3em;
+    position: relative;
+    left: 13px;
+    top: 13px;
+
+
+}
+
+.sec2 h3{
+    color: rgb(99, 53, 0);
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    font-size: 1.3em;
+    margin-top: 10px;
+}
+.sec2 li{
+position: relative;
+left: 20px;
+list-style: circle;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size: small;
+margin-bottom: 10px;
+    margin-top: 10px;
+}
+.sec3{
+position: relative;
+left: 20px;
+    margin-top: 10px;
+margin-bottom: 10px;
+}
+.sec3 li{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size: small;
+margin-bottom: 10px;
+    margin-top: 10px;
+}
+.sec3 h3{
+   color: rgb(99, 53, 0);
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    font-size: 1.3em; 
+    position: relative;
+    right: 12px;
+}
+.sec4{
+        margin-top: 10px;
+}
+.sec4 h3{
+font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    font-size: 1.3em; 
+    margin-bottom: 10px;
+    color: rgb(99, 53, 0);
+}
+.nut1{
+ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size: small;
+margin-bottom: 10px;   
+
+}
+.sec4 p{
+font-size: 12px;
+margin-bottom: 10px;
+}
+.nut1 span{
+    position: relative;
+    left: 270px;
+    font-weight: bolder;
+    font-size: 1.4em; 
+    margin-bottom: 10px;
+    color: rgb(99, 53, 0);
+}
+.nut1g span{
+     position: relative;
+    left: 280px;
+    font-weight: bolder;
+    font-size: 1.4em; 
+    margin-bottom: 10px;
+    color: rgb(99, 53, 0);
+
+}
